@@ -3,7 +3,7 @@ import { CustomWorld } from "./CustomWorld";
 import { POManager } from "../pageobjects/POManager";
 import { After, Before } from "@cucumber/cucumber";
 
-Before(async function (this:CustomWorld) {
+Before(async function (this:CustomWorld) {   
     this.brower = await chromium.launch({
         headless: false
     });

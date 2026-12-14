@@ -3,7 +3,7 @@ import { test as base, request, expect } from '@playwright/test';
 const loginPayLoad = { userEmail: 'rahulshettyw@gmail.com', userPassword: 'Learning@830$3mK3' };
 const orderPayLoad = {orders: [{ country: 'India', productOrderedId: '6960eac0c941646b7a8b3e68' }]};
  
-
+// define fixture
 export const customTest = base.test.extend({
     authenticatedPage: async ({ browser }, use) => {
         const context = await browser.newContext();
