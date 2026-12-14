@@ -1,0 +1,10 @@
+[
+  'ADIDAS ORIGINAL',
+  'ZARA COAT 3',
+  'iphone 13 pro',
+  'Laptop',
+  'qwerty',
+  'Practice T-Shirt',
+  'Practice T-Shirt',
+  'Practice T-Shirt'
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "ecommerce-validation;placing-an-order",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Placing an order",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1448114700
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3194722800
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "a login to the ecommerce application with \"shabiali09@gmail.com\" and \"Shabi@li786\"",
+            "match": {
+              "location": "step-definitions\\Ecommerce.steps.ts:6"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1873253399
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "Add a \"ZARA COAT 3\" to the cart",
+            "match": {
+              "location": "step-definitions\\Ecommerce.steps.ts:15"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 159188200
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "Verify \"ZARA COAT 3\" is displayed to the cart",
+            "match": {
+              "location": "step-definitions\\Ecommerce.steps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 964746000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "Enter valid details and Place the order",
+            "match": {
+              "location": "step-definitions\\Ecommerce.steps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 290950899,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"\u001b[7m | \u001b[27m6b1c58dbf1e24e33a3f553f2\u001b[7m | \u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"6b1c58dbf1e24e33a3f553f2\"\u001b[39m\n    at captureRawStack (C:\\Users\\DILSHAD AHMAD\\Documents\\PlaywrightUdamyPractice\\node_modules\\playwright-core\\lib\\coreBundle.js:9551:17)\n    at callMatcherAsStep (C:\\Users\\DILSHAD AHMAD\\Documents\\PlaywrightUdamyPractice\\node_modules\\playwright\\lib\\matchers\\expect.js:13342:57)\n    at Object.toBe (C:\\Users\\DILSHAD AHMAD\\Documents\\PlaywrightUdamyPractice\\node_modules\\playwright\\lib\\matchers\\expect.js:13334:23)\n    at CustomWorld.<anonymous> (C:\\Users\\DILSHAD AHMAD\\Documents\\PlaywrightUdamyPractice\\step-definitions\\Ecommerce.steps.ts:40:50)"
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "Verify order is present in the OrderHistory",
+            "match": {
+              "location": "step-definitions\\Ecommerce.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 587933499
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "ecommerce-validation",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Ecommerce Validation",
+    "tags": [],
+    "uri": "features\\Ecommerce.feature"
+  }
+]
