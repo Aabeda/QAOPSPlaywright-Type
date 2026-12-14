@@ -19,7 +19,7 @@ jobs:
       # run: npx playwright install --with-deps
     - name: Azure Login
       uses: azure/login@v2
-      with:
+      with:  
         creds: ${{ secrets.AZURE_CREDENTIALS }} 
     - name: Run Playwright tests
       env:
