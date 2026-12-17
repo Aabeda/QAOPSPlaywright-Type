@@ -1,10 +1,20 @@
-import { test as base, request, expect } from '@playwright/test';
+import { test as base, request, expect, type Page } from '@playwright/test';
 
 const loginPayLoad = { userEmail: 'rahulshettyw@gmail.com', userPassword: 'Learning@830$3mK3' };
 const orderPayLoad = {orders: [{ country: 'India', productOrderedId: '6960eac0c941646b7a8b3e68' }]};
  
+// define fixture
+type CustomFixtures = {
+    authenticatedPage: Page;
+    createOrder: { token: string; orderId: unknown };
+    testDataForOrder: {
+        productName: string;
+        userEmail: string;
+        userPassword: string;
+    };
+};
 
-export const customTest = base.test.extend({
+export const customTest = base.extend<CustomFixtures>({
     authenticatedPage: async ({ browser }, use) => {
         const context = await browser.newContext();
         const page = await context.newPage();
@@ -24,7 +34,7 @@ export const customTest = base.test.extend({
                 data : loginPayLoad
             }
         )
-        const loginResponseJson = loginResponse.json();
+        const loginResponseJson = await loginResponse.json();
         const token = loginResponseJson.token;
         console.log(token);
 
@@ -32,7 +42,7 @@ export const customTest = base.test.extend({
 
         const orderResposnse = await request.post("https://rahulshettyacademy.com/api/ecom/order/create-order",{
             data : orderPayLoad,
-            header : {
+            headers : {
                 "content-type" : "application/json",
                 "Authorization" : token
             }
